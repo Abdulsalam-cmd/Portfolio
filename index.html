@@ -15,7 +15,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:18px;paddi
 .eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.2em;font-weight:800} h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:15px 0;color:var(--white);letter-spacing:-.04em}
 .role{font-size:clamp(18px,2.6vw,25px);color:var(--blue);font-weight:700} .intro{max-width:680px;color:var(--muted);font-size:17px}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px} .btn{padding:11px 17px;border-radius:8px;border:1px solid var(--blue);font-weight:700;display:inline-block} .btn.primary{background:var(--blue);color:#061321} .hero-box{border:1px solid var(--line);background:linear-gradient(145deg,#112c47,#0b192a);padding:26px;border-radius:18px;box-shadow:0 20px 70px #0005}
-.metric{padding:13px 0;border-bottom:1px solid var(--line)} .metric:last-child{border:0} .metric strong{display:block;color:var(--white);font-size:20px} .metric span{color:var(--muted);font-size:13px}
+.profile-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}.profile-photo{display:block;width:min(100%,320px);aspect-ratio:4/5;object-fit:cover;object-position:center 35%;border-radius:16px;border:1px solid #315675;box-shadow:0 16px 42px #0007}.profile-caption strong{display:block;color:var(--white);font-size:19px}.profile-caption span{display:block;color:var(--cyan);font-size:13px}.profile-metrics{width:100%;text-align:left}.metric{padding:10px 0;border-bottom:1px solid var(--line)} .metric:last-child{border:0} .metric strong{display:block;color:var(--white);font-size:17px} .metric span{color:var(--muted);font-size:12px}
 section{padding:58px 0;border-top:1px solid #1a3048} .section-tag{color:var(--cyan);font-size:11px;letter-spacing:.2em;font-weight:800} h2{font-size:30px;margin:6px 0 24px;color:var(--white)} h3{margin:4px 0 12px;color:var(--white)} .lead{color:var(--muted);max-width:850px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px} .skill-card,.project-card,.panel{background:linear-gradient(145deg,var(--panel),#0a1726);border:1px solid var(--line);border-radius:14px;padding:20px}
 .chips{display:flex;flex-wrap:wrap;gap:8px} .chip{font-size:12px;color:#cfeaff;border:1px solid #285174;background:#102b43;padding:5px 9px;border-radius:30px}
@@ -42,11 +42,14 @@ footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var
 <p class="intro">IT-focused professional combining experience in Medical Billing Quality Assurance with hands-on learning and project exposure in AWS, Linux, DevOps automation and networking. Interested in opportunities across Cloud, DevOps and IT Support.</p>
 <div class="actions"><a class="btn primary" href="#projects">Explore Projects</a><a class="btn" href="mailto:abdulsallu104@gmail.com">Contact Me</a></div>
 </div>
-<aside class="hero-box">
+<aside class="hero-box profile-card">
+<img class="profile-photo" src="assets/abdul-salam-profile.webp" alt="Professional studio portrait of Abdul Salam A" loading="eager">
+<div class="profile-caption"><strong>Abdul Salam A</strong><span>Cloud • DevOps • IT Support</span></div>
+<div class="profile-metrics">
 <div class="metric"><strong>Omega Healthcare</strong><span>Medical Billing / Quality Assurance</span></div>
-<div class="metric"><strong>March 2022 – February 2027*</strong><span>Employment period (expected last working date: 1 February 2027)</span></div>
 <div class="metric"><strong>AWS • Linux • DevOps</strong><span>Technical learning and project experience</span></div>
 <div class="metric"><strong>5 Projects</strong><span>Cloud, automation, Linux and networking labs</span></div>
+</div>
 </aside>
 </section>
 
