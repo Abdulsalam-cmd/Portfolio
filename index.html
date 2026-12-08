@@ -1,158 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdul Salam | AWS & DevOps Portfolio</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Abdul Salam A — Cloud, DevOps and IT Support skills, projects and professional experience.">
+<title>ABDUL SALAM A | Cloud, DevOps & IT Support Portfolio</title>
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
-}
-
-body{
-    background:#f5f7fa;
-    color:#333;
-}
-
-header{
-    background:#232f3e;
-    color:white;
-    text-align:center;
-    padding:60px 20px;
-}
-
-header h1{
-    font-size:3rem;
-}
-
-header p{
-    margin-top:10px;
-    font-size:1.2rem;
-}
-
-.btn{
-    display:inline-block;
-    margin-top:20px;
-    padding:12px 25px;
-    background:#ff9900;
-    color:white;
-    text-decoration:none;
-    border-radius:5px;
-}
-
-section{
-    padding:60px 10%;
-}
-
-h2{
-    margin-bottom:20px;
-    color:#232f3e;
-}
-
-.skills{
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px;
-}
-
-.skill{
-    background:#232f3e;
-    color:white;
-    padding:10px 15px;
-    border-radius:5px;
-}
-
-.project-card{
-    background:white;
-    padding:20px;
-    margin-bottom:20px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,0.1);
-}
-
-footer{
-    background:#232f3e;
-    color:white;
-    text-align:center;
-    padding:20px;
-}
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10243a;--text:#e8f0fa;--muted:#a8bbd1;--blue:#54b8ff;--cyan:#67e8f9;--line:#203b57;--white:#fff}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 80% 0%,#123456 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.65 Inter,Segoe UI,Arial,sans-serif}
+a{color:var(--cyan);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{width:min(1100px,92%);margin:auto} header{position:sticky;top:0;z-index:5;background:#07111feF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0} .brand{font-weight:800;letter-spacing:.08em;color:var(--white)} .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.hero{padding:90px 0 70px;display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:center}
+.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.2em;font-weight:800} h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:15px 0;color:var(--white);letter-spacing:-.04em}
+.role{font-size:clamp(18px,2.6vw,25px);color:var(--blue);font-weight:700} .intro{max-width:680px;color:var(--muted);font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px} .btn{padding:11px 17px;border-radius:8px;border:1px solid var(--blue);font-weight:700;display:inline-block} .btn.primary{background:var(--blue);color:#061321} .hero-box{border:1px solid var(--line);background:linear-gradient(145deg,#112c47,#0b192a);padding:26px;border-radius:18px;box-shadow:0 20px 70px #0005}
+.metric{padding:13px 0;border-bottom:1px solid var(--line)} .metric:last-child{border:0} .metric strong{display:block;color:var(--white);font-size:20px} .metric span{color:var(--muted);font-size:13px}
+section{padding:58px 0;border-top:1px solid #1a3048} .section-tag{color:var(--cyan);font-size:11px;letter-spacing:.2em;font-weight:800} h2{font-size:30px;margin:6px 0 24px;color:var(--white)} h3{margin:4px 0 12px;color:var(--white)} .lead{color:var(--muted);max-width:850px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px} .skill-card,.project-card,.panel{background:linear-gradient(145deg,var(--panel),#0a1726);border:1px solid var(--line);border-radius:14px;padding:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px} .chip{font-size:12px;color:#cfeaff;border:1px solid #285174;background:#102b43;padding:5px 9px;border-radius:30px}
+.project-index{font-size:10px;letter-spacing:.18em;color:var(--cyan);font-weight:800} ul{padding-left:19px;color:var(--muted)} li{margin:7px 0}
+.timeline{border-left:2px solid #2a6c9a;padding-left:22px} .date{color:var(--cyan);font-size:13px;font-weight:700} .roleline{color:var(--muted)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px} .contact-list p{margin:8px 0;color:var(--muted);overflow-wrap:anywhere}
+footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.grid,.two-col{grid-template-columns:1fr}.navlinks{gap:9px;font-size:11px}nav{align-items:flex-start;flex-direction:column}}
+@media print{header{position:static}.actions{display:none}body{background:#07111f}}
 </style>
 </head>
-
 <body>
-
-<header>
-    <h1>Abdul Salam</h1>
-    <p>AWS • Linux • Docker • DevOps Enthusiast</p>
-
-    <a href="https://github.com/yourusername" class="btn">
-        View GitHub
-    </a>
-</header>
-
-<section>
-    <h2>About Me</h2>
-    <p>
-        Passionate about Cloud Computing and DevOps.
-        Currently learning AWS, Linux, Docker, Git, GitHub,
-        CI/CD, and Infrastructure Automation.
-    </p>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">ABDUL SALAM A</a>
+<div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="home" style="border:0">
+<div>
+<div class="eyebrow">CLOUD • DEVOPS • IT SUPPORT</div>
+<h1>Abdul<br>Salam A</h1>
+<div class="role">Cloud &amp; DevOps | IT Support</div>
+<p class="intro">IT-focused professional combining experience in Medical Billing Quality Assurance with hands-on learning and project exposure in AWS, Linux, DevOps automation and networking. Interested in opportunities across Cloud, DevOps and IT Support.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore Projects</a><a class="btn" href="mailto:abdulsallu104@gmail.com">Contact Me</a></div>
+</div>
+<aside class="hero-box">
+<div class="metric"><strong>Omega Healthcare</strong><span>Medical Billing / Quality Assurance</span></div>
+<div class="metric"><strong>March 2022 – February 2027*</strong><span>Employment period (expected last working date: 1 February 2027)</span></div>
+<div class="metric"><strong>AWS • Linux • DevOps</strong><span>Technical learning and project experience</span></div>
+<div class="metric"><strong>5 Projects</strong><span>Cloud, automation, Linux and networking labs</span></div>
+</aside>
 </section>
 
-<section>
-    <h2>Technical Skills</h2>
-
-    <div class="skills">
-        <div class="skill">AWS</div>
-        <div class="skill">Linux</div>
-        <div class="skill">Docker</div>
-        <div class="skill">Git</div>
-        <div class="skill">GitHub</div>
-        <div class="skill">Networking</div>
-        <div class="skill">Bash</div>
-    </div>
+<section id="about">
+<div class="section-tag">01 / PROFILE</div><h2>About Me</h2>
+<p class="lead">I am a B.Com graduate with professional experience in Medical Billing and Quality Assurance at Omega Healthcare. My work includes daily audits, production monitoring, client meetings, clarification tracking, team huddles, audit feedback and continuous improvement to help users meet quality SLAs and client expectations.</p>
+<p class="lead">I have completed a Cloud Computing course and developed technical capability in AWS, Linux, DevOps tools and networking. I am seeking to apply my process discipline, communication, monitoring and technical skills in Cloud / DevOps or IT Support roles.</p>
 </section>
 
-<section>
-    <h2>Projects</h2>
-
-    <div class="project-card">
-        <h3>AWS EC2 Web Hosting</h3>
-        <p>
-            Hosted a static website using an EC2 instance.
-        </p>
-    </div>
-
-    <div class="project-card">
-        <h3>Dockerized Nginx Application</h3>
-        <p>
-            Built and deployed a containerized web application.
-        </p>
-    </div>
-
-    <div class="project-card">
-        <h3>Linux Administration Lab</h3>
-        <p>
-            User management, groups, permissions, and package management.
-        </p>
-    </div>
+<section id="experience">
+<div class="section-tag">02 / PROFESSIONAL EXPERIENCE</div><h2>Work Experience</h2>
+<div class="timeline">
+<div class="date">3 March 2022 – 1 February 2027 (expected last working date)</div>
+<h3>Omega Healthcare</h3><div class="roleline">Medical Billing / Quality Assurance</div>
+<ul><li>Conduct daily audits to evaluate user performance and maintain quality standards.</li><li>Monitor user production and track performance against quality expectations.</li><li>Maintain clarification trackers and coordinate follow-ups to support timely resolution of process queries.</li><li>Participate in client meetings and share updates on audit findings, production, and quality performance.</li><li>Conduct daily team huddles to communicate priorities, address concerns, and reinforce process expectations.</li><li>Provide audit feedback to users and share feedback reports and updates through email.</li><li>Drive continuous improvement by guiding users toward meeting quality SLAs and aligning performance with client expectations.</li></ul>
+</div>
+<p class="lead"><small>*The last working date is future-dated as provided and is presented as expected.</small></p>
 </section>
 
-<section>
-    <h2>Contact</h2>
-
-    <p>Email: your-email@gmail.com</p>
-    <p>GitHub: github.com/yourusername</p>
-    <p>LinkedIn: linkedin.com/in/yourprofile</p>
+<section id="skills">
+<div class="section-tag">03 / TECHNICAL TOOLKIT</div><h2>Technical Skills</h2>
+<div class="grid"><article class="skill-card"><h3>AWS Cloud</h3><div class="chips"><span class="chip">EC2</span><span class="chip">VPC</span><span class="chip">S3</span><span class="chip">Transit Gateway</span><span class="chip">EBS</span><span class="chip">Lambda</span><span class="chip">IAM</span><span class="chip">CloudWatch</span><span class="chip">RDS</span><span class="chip">Route 53</span><span class="chip">Auto Scaling</span><span class="chip">ELB</span><span class="chip">CloudFront</span><span class="chip">SNS</span><span class="chip">EFS</span><span class="chip">CloudTrail</span><span class="chip">SQS</span><span class="chip">Redshift</span><span class="chip">CloudFormation</span><span class="chip">ECS</span><span class="chip">ECR</span><span class="chip">EKS</span><span class="chip">Elastic Beanstalk</span></div></article><article class="skill-card"><h3>DevOps &amp; Automation</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Jenkins</span></div></article><article class="skill-card"><h3>Monitoring</h3><div class="chips"><span class="chip">Prometheus</span><span class="chip">Grafana</span></div></article><article class="skill-card"><h3>Operating Systems</h3><div class="chips"><span class="chip">Linux</span><span class="chip">Windows</span></div></article><article class="skill-card"><h3>Networking</h3><div class="chips"><span class="chip">DNS</span><span class="chip">TCP/IP</span><span class="chip">OSI Model</span><span class="chip">IP Addressing</span><span class="chip">Subnetting</span><span class="chip">DHCP</span><span class="chip">CCNA concepts</span></div></article></div>
 </section>
 
-<footer>
-    <p>© 2026 Abdul Salam | AWS & DevOps Portfolio</p>
-</footer>
+<section id="projects">
+<div class="section-tag">04 / HANDS-ON WORK</div><h2>Projects &amp; Labs</h2>
+<div class="grid">
+      <article class="project-card">
+        <div class="project-index">PROJECT 01</div>
+        <h3>Terraform &amp; Ansible Infrastructure Automation on AWS</h3>
+        <ul><li>Provisioned and configured AWS infrastructure using Terraform and Ansible.</li><li>Automated server deployment and configuration management following Infrastructure as Code (IaC) practices.</li></ul>
+      </article>
+      <article class="project-card">
+        <div class="project-index">PROJECT 02</div>
+        <h3>Jenkins &amp; Ansible CI/CD Automation</h3>
+        <ul><li>Built CI/CD pipelines using Jenkins and Ansible to automate application deployment workflows.</li><li>Improved deployment consistency and reduced manual intervention.</li></ul>
+      </article>
+      <article class="project-card">
+        <div class="project-index">PROJECT 03</div>
+        <h3>Kubernetes (EKS) Deployment Automation</h3>
+        <ul><li>Automated deployment and management of containerized applications on Amazon EKS.</li><li>Configured Kubernetes resources and deployment processes using Ansible.</li></ul>
+      </article>
+      <article class="project-card">
+        <div class="project-index">PROJECT 04</div>
+        <h3>Linux System Administration</h3>
+        <ul><li>Managed Linux users, groups, permissions, SSH access, and security configurations.</li><li>Performed system administration, troubleshooting, and server maintenance tasks.</li></ul>
+      </article>
+      <article class="project-card">
+        <div class="project-index">PROJECT 05</div>
+        <h3>Network Administration Lab</h3>
+        <ul><li>Configured DHCP, DHCP Relay Agent, static IP addressing, and Telnet connectivity.</li><li>Performed basic router and switch configuration using CCNA networking concepts.</li></ul>
+      </article></div>
+</section>
 
-</body>
-</html>
+<section id="education">
+<div class="section-tag">05 / EDUCATION &amp; TRAINING</div><h2>Education &amp; Certifications</h2>
+<div class="two-col">
+<div class="panel"><h3>Education</h3>
+<ul>
+<li><strong>B.Com</strong> — C. Abdul Hakeem College, Vellore (2018–2021)</li>
+<li><strong>HSC</strong> — Islamiah Boys Higher Secondary School, Vellore (2016–2018)</li>
+<li><strong>SSLC</strong> — Vidya Mandir Higher Secondary School, Vellore (2014–2016)</li>
+</ul></div>
+<div class="panel"><h3>Certifications &amp; Training</h3>
+<ul>
+<li>AWS Solutions Architect Certification — Besant Technologies</li>
+<li>DevOps Certification — Besant Technologies</li>
+<li>Linux Certification — Besant Technologies</li>
+<li>Cloud Computing course — Completed</li>
+</ul>
+<p class="lead"><small>Training provider certificates are listed as supplied; no claim of an AWS-issued professional certification is made.</small></p>
+</div></div>
+</section>
+
+<section id="contact">
+<div class="section-tag">06 / GET IN TOUCH</div><h2>Contact</h2>
+<div class="panel contact-list">
+<p><strong>Email:</strong> <a href="mailto:abdulsallu104@gmail.com">abdulsallu104@gmail.com</a></p>
+<p><strong>Phone:</strong> +91 8148041822</p>
+<p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/abdulsalam-8148041822abdul" target="_blank" rel="noopener">https://www.linkedin.com/in/abdulsalam-8148041822abdul</a></p>
+<p><strong>GitHub:</strong> <a href="https://github.com/Abdulsalam-cmd" target="_blank" rel="noopener">https://github.com/Abdulsalam-cmd</a></p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© ABDUL SALAM A · Cloud, DevOps &amp; IT Support Portfolio · Built as a professional profile.</div></footer>
+</body></html>
